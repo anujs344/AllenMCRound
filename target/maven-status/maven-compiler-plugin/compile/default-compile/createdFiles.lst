@@ -1,0 +1,16 @@
+com\flightbooking\repository\InMemoryStore.class
+com\flightbooking\model\Seat$Status.class
+com\flightbooking\model\Seat.class
+com\flightbooking\model\Flight.class
+com\flightbooking\model\User.class
+com\flightbooking\config\DataInitializer.class
+com\flightbooking\controller\FlightController.class
+com\flightbooking\model\Booking.class
+com\flightbooking\dto\FlightSearchResult.class
+com\flightbooking\model\Order.class
+com\flightbooking\dto\BookFlightRequest.class
+com\flightbooking\service\FlightBookingService.class
+com\flightbooking\dto\AddFlightRequest.class
+com\flightbooking\dto\SeatSearchDto.class
+com\flightbooking\FlightBookingApplication.class
+com\flightbooking\model\Order$Status.class
